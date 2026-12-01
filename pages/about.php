@@ -38,10 +38,7 @@ require_once "../includes/header.php";
             <h2>Welcome to Ahungalla Sea Turtle Conservation and Research Centre</h2>
 
             <p>
-                Sea turtles play an important role in maintaining
-                healthy marine ecosystems. However, they face many
-                environmental threats that affect their survival.
-            </p>
+                Ahungalla Sea Turtle Conservation Project is a local initiative on Sri Lanka’s southwest coast dedicated to protecting sea turtles through responsible conservation, education, volunteer support, beach care, and community awareness. Our mission is to help create a safer future for sea turtles while promoting ethical and meaningful conservation experiences.
 
             <p>
                 Our website aims to provide educational information
