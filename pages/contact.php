@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     } else {
 
         // Receiver email address
-        $receiver = "tharushinirmani422@gmail.com";
+        $receiver = "amashitharuka0915@gmail.com";
 
         // Email subject
         $emailSubject = "Turtle Haven Contact: " . $subject;
