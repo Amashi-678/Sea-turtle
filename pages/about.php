@@ -38,19 +38,15 @@ require_once "../includes/header.php";
             <h2>Welcome to Ahungalla Sea Turtle Conservation and Research Centre</h2>
 
             <p>
-                Ahungalla Sea Turtle Conservation Project is a local initiative on Sri Lanka’s southwest coast dedicated to protecting sea turtles through responsible conservation, education, volunteer support, beach care, and community awareness. Our mission is to help create a safer future for sea turtles while promoting ethical and meaningful conservation experiences.
+                Ahungalla Sea Turtle Conservation and Research Centre is dedicated to protecting sea turtles and promoting marine conservation in Sri Lanka. The centre supports sea turtle conservation through activities such as turtle hatchery management, egg protection, caring for injured sea turtles, and hatchling release.
 
-            <p>
-                Our website aims to provide educational information
-                about sea turtles, conservation activities and
-                responsible visitor practices.
             </p>
 
             <p>
-                Through awareness and education, we encourage
-                visitors to understand the importance of protecting
-                sea turtles and their natural habitats.
+                The centre also aims to educate local and international visitors about different sea turtle species, their natural habitats, and the threats they face. Through conservation activities and awareness programmes, the centre encourages visitors to understand the importance of protecting sea turtles and preserving the marine environment.
             </p>
+
+            
 
         </div>
 
@@ -81,10 +77,7 @@ require_once "../includes/header.php";
                 <h3>Our Mission</h3>
 
                 <p>
-                    To promote awareness about sea turtle
-                    conservation, educate visitors about
-                    environmental threats and encourage
-                    responsible behaviour towards marine life.
+                    Our mission is to support sea turtle conservation through egg protection, hatchery activities, injured turtle care, and responsible hatchling releases. We also aim to educate visitors about marine conservation and encourage responsible environmental practices.
                 </p>
             </div>
 
@@ -94,10 +87,7 @@ require_once "../includes/header.php";
                 <h3>Our Vision</h3>
 
                 <p>
-                    To support a future where sea turtles and
-                    their natural habitats are protected through
-                    environmental awareness, education and
-                    responsible conservation practices.
+                    Our vision is to create a future where sea turtles and their natural habitats are protected, marine ecosystems are preserved, and people actively participate in conservation efforts.
                 </p>
             </div>
 
