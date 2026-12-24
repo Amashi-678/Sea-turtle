@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     } else {
 
         // Receiver email address
-        $receiver = "tharushinirmani422@gmail.com";
+        $receiver = "turtlehaveninfo@gmail.com";
 
         // Email subject
         $emailSubject = "Turtle Haven Contact: " . $subject;
@@ -87,7 +87,7 @@ require_once __DIR__ . "/../includes/header.php";
                 <p>Ahungalla, Sri Lanka</p>
 
                 <h3>Email</h3>
-                <p>tharushinirmani422@gmail.com</p>
+                <p>turtlehaveninfo@gmail.com</p>
 
                 <h3>Opening Hours</h3>
                 <p>Monday - Sunday</p>

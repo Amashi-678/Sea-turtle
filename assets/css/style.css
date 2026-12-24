@@ -34,6 +34,142 @@ img {
 
 
 /* HEADER */
+
+/* ===================================
+   USER PROFILE PAGE
+=================================== */
+
+.profile-section {
+    background: #f4f8f7;
+    padding: 60px 20px;
+    min-height: 600px;
+}
+
+.profile-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.profile-heading {
+    margin-bottom: 30px;
+}
+
+.profile-heading h2 {
+    color: #087f70;
+    font-size: 30px;
+}
+
+.profile-heading p {
+    color: #666;
+}
+
+.profile-card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.profile-card h3 {
+    color: #103d43;
+    margin-bottom: 22px;
+}
+
+.profile-details p {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+.booking-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.profile-booking-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.profile-booking-table th {
+    background: #087f70;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.profile-booking-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+.booking-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.booking-status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.booking-status.confirmed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.booking-status.cancelled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.no-bookings {
+    color: #777;
+    padding: 15px 0;
+}
+
+.profile-book-btn,
+.profile-back-btn {
+    display: inline-block;
+    background: #087f70;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.profile-book-btn:hover,
+.profile-back-btn:hover {
+    background: #065f55;
+}
+
+.profile-nav-btn {
+    color: #087f70;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+.profile-nav-btn:hover {
+    color: #065f55;
+}
+
+@media (max-width: 768px) {
+    .profile-card {
+        padding: 18px;
+    }
+
+    .profile-heading h2 {
+        font-size: 25px;
+    }
+}
+
 .header {
     background: #ffffff;
     padding: 15px 0;
@@ -50,12 +186,6 @@ img {
     gap: 20px;
 }
 
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: #087f70;
-    white-space: nowrap;
-}
 
 .nav-links {
     display: flex;
@@ -1248,3 +1378,69 @@ img {
     background-size: cover;
     background-position: center;
 }
+
+
+/* =================================
+   SEA TURTLE HEADER LOGO
+================================= */
+
+.header .navbar .logo {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.header .navbar .logo img.logo-img {
+    width: 48px !important;
+    height: 48px !important;
+    max-width: 48px !important;
+    min-width: 48px !important;
+    object-fit: contain !important;
+    display: block !important;
+    flex-shrink: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.header .navbar .logo span {
+    display: inline-block !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: #087f70 !important;
+    line-height: 1.2;
+}
+
+/* Social Media Links */
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-links a i {
+    font-size: 19px;
+    width: 22px;
+}
+
+.social-links a:hover {
+    color: #35c5a4;
+    transform: translateX(5px);
+}
+
+

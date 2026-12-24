@@ -170,7 +170,7 @@ require_once "../includes/header.php";
             helps ensure their survival for future generations.
         </p>
 
-        <a href="conservation.php" class="btn-primary">
+        <a href="about.php" class="btn-primary">
             Learn About Conservation
         </a>
 
